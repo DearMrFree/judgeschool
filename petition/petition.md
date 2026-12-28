@@ -33,6 +33,8 @@ The courts already teach their judges, and they know how. A legislature that rea
 Dr. Freedom Cheteni, founder of Judge School
 December 27, 2026
 
+Dr. Cheteni brings this petition as an individual. It does not speak for any school, company or other organization that he works with.
+
 ## The question
 
 Should state legislatures order a public study of a school of judgment, led by the courts? Yes or no.
