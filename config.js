@@ -1,2 +1,2 @@
-/* The address of the ballot box, and the public key of its check. Empty means that the count is not open yet. */
-export const API='',SITEKEY='';
+/* The address of the ballot box, and the public key of its check. If either is empty, the count is closed. */
+export const API='https://judgeschool-ballot.judgeschool.workers.dev',SITEKEY='0x4AAAAAAHE3rNkotQIrK74X';

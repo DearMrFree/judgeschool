@@ -8,7 +8,7 @@ HOSTS = "judgeschool.org,www.judgeschool.org"
 [[d1_databases]]
 binding = "DB"
 database_name = "judgeschool"
-database_id = "FILL-IN-AFTER-CREATE"
+database_id = "9eb8fa74-7531-4fd5-bd44-7404f1c8d500"
 
 [triggers]
 crons = ["17 0 * * *"]
