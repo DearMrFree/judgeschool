@@ -8,7 +8,7 @@ MO='January February March April May June July August September October November
 def nice(d):
     p=d.split('-')
     return p[0] if len(p)==1 else f'{MO[int(p[1])-1]} {p[0]}' if len(p)==2 else f'{MO[int(p[1])-1]} {int(p[2])}, {p[0]}'
-KIND={'trial-court-orders-2009-2012':'Orders and opinions','trial-court-filings-2009-2012':'Court filings','pickett-law-firm-court-papers-2009-2012':'Court filings','appeal-briefs-2010-2011':'Appeal papers','his-appeal-papers-2010-2012':'Appeal papers','law-firm-letters-and-drafts-2009-2012':'Letters and drafts','immigration-records-2009':'Immigration records'}
+KIND={'trial-court-orders-2009-2012':'Orders and opinions','trial-court-filings-2009-2012':'Court filings','pickett-law-firm-court-papers-2009-2012':'Court filings','appeal-briefs-2010-2011':'Appeal papers','his-appeal-papers-2010-2012':'Appeal papers','law-firm-letters-and-drafts-2009-2012':'Letters and drafts','more-law-firm-letters-2009-2012':'Letters and drafts','immigration-records-2009':'Immigration records'}
 P=[]
 for d,k in KIND.items():
     s=open(f'{R}/{d}/README.md').read()
@@ -44,7 +44,7 @@ def add(f,w):
         fr=re.search(r'\*\*From:\*\* (.*?)\s*\n',r);to=re.search(r'\*\*To:\*\* (.*?)\s*\n',r);su=re.search(r'\*\*Subject:\*\* (.*?)\s*\n',r)
         E.append(dict(d=f'{m[4]}-{MO.index(m[2])+1:02d}-{int(m[3]):02d}',c=m[5],w=w,f=fr[1],o=to[1] if to else 'Freedom Cheteni',t=su[1],x=re.split(r'\n## ',r.split('\n\n',2)[-1])[0].strip(),u=G+f+'#'+re.sub(r'[^\w\- ]','',h.lower()).replace(' ','-')))
 add('law-firm-emails-2010-2012/README.md','Ms. Beyer’s office');add('law-firm-emails-2010-2012/pickett-law-firm-2009-2013.md','The Pickett Law Firm');add('law-firm-emails-2010-2012/hubert-hernandez-2009-2010.md','Hubert & Hernandez')
-for y in('2009-2010','2011','2012-2013'):add(f'his-emails-2009-2013/{y}.md','Freedom Cheteni')
+for y in('2009-2010','2011','2012-2013','more-emails-2009-2026'):add(f'his-emails-2009-2013/{y}.md','Freedom Cheteni')
 for b in re.split(r'\n### ',open(f'{R}/law-firm-emails-2010-2012/pickett-law-firm-2013.md').read())[1:]:
     h,_,r=b.partition('\n');E.append(dict(d='2013-08-12',c=h.strip(),w='The Pickett Law Firm',f='Mark Pickett',o='Freedom Cheteni',t=re.search(r'\*\*Subject:\*\* (.*)',r)[1].strip(),x=r.split('\n\n',2)[-1].strip(),u=G+'law-firm-emails-2010-2012/pickett-law-firm-2013.md'))
 for b in re.split(r'\n### ',open(f'{R}/his-emails-may-2011.md').read())[1:]:
