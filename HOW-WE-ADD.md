@@ -40,6 +40,7 @@ These rules bind people and agents alike.
 
 - Only a person adds or removes a case.
 - No family, juvenile, guardianship or sealed case, no immigration case about one person, and no case in which the School's founder is a party.
+- The founder’s own case is on the [Records](records/) page. He posted it. The School does not follow it, teach it as a course, or rule on it.
 - We report what the docket shows. We don't predict a ruling.
 
 ## Agents

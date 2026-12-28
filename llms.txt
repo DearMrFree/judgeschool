@@ -29,6 +29,10 @@
 - [Petition](https://judgeschool.org/petition/petition.md): the text, and the question that humans and agents are asked
 - [States](https://judgeschool.org/data/states.json), [empty federal seats](https://judgeschool.org/data/vacancies.json), [bills and rules](https://judgeschool.org/data/bills.json), [courts](https://judgeschool.org/data/courts.json)
 
+## Records
+
+- [The records of the case of Patrick D.](https://judgeschool.org/records/): the founder’s own family case. [List](https://judgeschool.org/records/records.json), [text](https://judgeschool.org/records/text.json)
+
 ## Reading
 
 - [The book, review draft 4](https://judgeschool.org/book.md): In re the First Degree
