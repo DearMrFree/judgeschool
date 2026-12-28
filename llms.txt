@@ -38,3 +38,4 @@
 - [The book, review draft 4](https://judgeschool.org/book.md): In re the First Degree
 - [The Law Review, volume 1, number 1](https://judgeschool.org/review.md): The Second Run
 - [Authorities](https://judgeschool.org/authorities.json): every authority opened, and the point it was opened for
+- [Case Study No. 1: Whose statement is it?](https://judgeschool.org/cases/): a customer, an AI agent that stated false facts in paid work, and the company that sells it; facts, law on both sides, no ruling.
