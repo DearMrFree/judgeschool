@@ -8,7 +8,7 @@ MO='January February March April May June July August September October November
 def nice(d):
     p=d.split('-')
     return p[0] if len(p)==1 else f'{MO[int(p[1])-1]} {p[0]}' if len(p)==2 else f'{MO[int(p[1])-1]} {int(p[2])}, {p[0]}'
-KIND={'trial-court-orders-2009-2012':'Orders and opinions','trial-court-filings-2009-2012':'Court filings','pickett-law-firm-court-papers-2009-2012':'Court filings','appeal-briefs-2010-2011':'Appeal papers','his-appeal-papers-2010-2012':'Appeal papers','law-firm-letters-and-drafts-2009-2012':'Letters and drafts','more-law-firm-letters-2009-2012':'Letters and drafts','immigration-records-2009':'Immigration records'}
+KIND={'trial-court-orders-2009-2012':'Orders and opinions','trial-court-filings-2009-2012':'Court filings','pickett-law-firm-court-papers-2009-2012':'Court filings','appeal-briefs-2010-2011':'Appeal papers','his-appeal-papers-2010-2012':'Appeal papers','law-firm-letters-and-drafts-2009-2012':'Letters and drafts','more-law-firm-letters-2009-2012':'Letters and drafts','his-draft-court-papers-2009-2012':'Court filings','immigration-records-2009':'Immigration records'}
 P=[]
 for d,k in KIND.items():
     s=open(f'{R}/{d}/README.md').read()

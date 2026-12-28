@@ -16,6 +16,7 @@ meta=json.load(open(R+'records.json'));T=json.load(open(R+'text.json'));I=[];see
 for p in meta['papers']:
     assert p['u'].startswith(G) and p['u'].endswith('.pdf'),p['u']
     i='p-'+p['u'].rsplit('/',1)[1][:-4];seen[i]+=1;assert seen[i]==1,i
+    if 'his-draft-court-papers' in p['u']:p['n']=((p.get('n') or '')+' Copy from an email, with no court stamp.').strip()
     I.append(dict(id=i,d=p['d'],s=p['d'].ljust(10,'-')+' 00:00',k=p['k'],v=voice(p['w']),t=p['t'],who=p['w'],n=p.get('n') or '',pg=p['p'],u=p['u'],pdf=F+p['u'][len(G):],x=T['papers'][p['i']]))
 for m in T['emails']:
     h=datetime.datetime.strptime(m['c'],'%I:%M %p').strftime('%H%M');v=voice(m['w']);i=f"e-{m['d'].replace('-','')}-{h}{v}";seen[i]+=1
