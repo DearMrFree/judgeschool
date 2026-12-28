@@ -20,6 +20,10 @@
 - [Review](https://judgeschool.org/courses/9.md): How would anyone catch me?
 - [Repair](https://judgeschool.org/courses/10.md): What do I do now that I was wrong?
 
+## Lessons from published opinions
+
+- [Three lessons and a method](https://judgeschool.org/lessons/lessons.md): decide first, then read what the court did
+
 ## The country
 
 - [Petition](https://judgeschool.org/petition/petition.md): the text, and the question that humans and agents are asked
