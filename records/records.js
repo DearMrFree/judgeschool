@@ -13,5 +13,8 @@ $('#st').textContent='Searching.';let t;try{t=await get()}catch{if(me===n)$('#st
 const r=q.length>1&&re(q),o=[];
 if(k!=='E')for(const l of L){if(k&&l.dataset.k!==k||wr&&!wr.test(l.dataset.w))continue;const a=l.querySelector('a'),x=t.papers[l.id];if(r&&!r.test(a.textContent)&&!r.test(x))continue;o.push([l.querySelector('time').dateTime,`<div class="hit"><a href="${a.href}">${esc(a.textContent)}</a><small>${esc(l.querySelector('time').textContent)}. ${esc(l.dataset.w)}. ${l.lastChild.textContent}.</small>${r?cut(x,r):''}</div>`])}
 const p=o.length;if(!k||k==='E')for(const m of t.emails){if(wr&&!wr.test(m.w+' '+(m.w==='Ms. Beyer’s office'?'beyer':'')))continue;const x=plain(m.x);if(r&&!r.test(m.t)&&!r.test(x))continue;o.push([m.d,mail(m,r?cut(x,r):'')])}
-o.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);const e=o.length-p;$('#st').textContent=o.length?`${p} paper${p===1?'':'s'} and ${e} email${e===1?'':'s'}, oldest first.`:'Nothing matches. Try one word, or choose Everything and Anyone.';$('#res').innerHTML=o.map(x=>x[1]).join('');$('#list').hidden=true}
+o.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);const e=o.length-p;$('#st').textContent=o.length?[p&&`${p} paper${p===1?'':'s'}`,e&&`${e} email${e===1?'':'s'}`].filter(Boolean).join(' and ')+', oldest first.':'Nothing matches. Try one word, or choose Everything and Anyone.';$('#res').innerHTML=o.map(x=>x[1]).join('');$('#list').hidden=true}
 let z;$('#q').oninput=()=>{clearTimeout(z);z=setTimeout(run,220)};$('#k').onchange=$('#w').onchange=run;
+const go={'#pickett-emails':'pickett|swaim','#beyer-emails':'beyer|hubert','#cheteni-emails':'cheteni|rodey'};
+function jump(){const w=go[location.hash];if(!w)return;$('#q').value='';$('#k').value='E';$('#w').value=w;run().then(()=>$('#all').scrollIntoView())}
+addEventListener('hashchange',jump);document.querySelectorAll('.go a').forEach(a=>a.addEventListener('click',()=>{if(location.hash===a.hash)jump()}));jump();
