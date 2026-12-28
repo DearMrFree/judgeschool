@@ -31,7 +31,7 @@
 
 ## Records
 
-- [The records of the case of Patrick D.](https://judgeschool.org/records/): the founder’s own family case. [List](https://judgeschool.org/records/records.json), [text](https://judgeschool.org/records/text.json)
+- [The records of the case of Patrick D.](https://judgeschool.org/records/): the founder’s own family case. Each paper and email has its own link. [List as CSV](https://judgeschool.org/records/records.csv), [email text](https://judgeschool.org/records/emails.json), [paper text](https://judgeschool.org/records/papers.json)
 
 ## Reading
 

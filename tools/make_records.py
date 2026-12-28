@@ -1,6 +1,7 @@
 """Build records/ from the public repository DearMrFree/fathernewmexico.
 Usage: python3 tools/make_records.py <clone of fathernewmexico> <folder of page text>
-Only files that are already public there are read."""
+Only files that are already public there are read.
+Then run tools/make_room.py, which builds the page people see."""
 import hashlib,json,re,sys,os,glob,html,subprocess
 R,T=sys.argv[1:3];H=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');G='https://github.com/DearMrFree/fathernewmexico/blob/main/'
 MO='January February March April May June July August September October November December'.split()
@@ -78,7 +79,7 @@ page=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Recor
 <div id="list"><div class="yrs">{''.join(f'<a href="#y{y}">{y}</a>' for y in Y)}</div>{rows}</div></div></section>
 <section class="band leaf"><div class="in two"><div><h2>What is covered</h2><ul><li>The last name, home address and phone of the mother’s family. Published court opinions call them D.</li><li>The child’s middle name, birth date, school, health and activities.</li><li>Social Security, immigration and account numbers.</li><li>Passages about health, or claims of abuse or crime, in emails.</li></ul><p>Each folder on GitHub says exactly what is covered in it.</p></div><div><h2>What is not posted</h2><ul><li>One paper from the criminal case about Judge Murphy, because a 2012 order sealed part of that file.</li><li>The court expert’s custody report. The father’s lawyers wrote in 2010 that it had not been filed.</li><li>Mail between the father and his own lawyers, except one 2011 email.</li><li>53 of the father’s emails to the other side’s lawyers.</li><li>The family’s tax, medical and school papers, and attached files that no one has reviewed.</li></ul><p><a href="{G}what-claude-published-and-withheld-2026-12-27.pdf">The full account of what was posted and what was not</a></p></div></div></section>
 <section class="band"><div class="in"><h2>How to read these</h2><p>Briefs, letters and emails say what one side claimed. Orders and opinions say what a court decided. Accusations are not findings, and Ms. Beyer, and Mr. Pickett for his clients, denied them.</p><p>This is the founder’s own case, so it is kept apart from the School’s work. It is not a course, and no judge or agent of the School rules on it. One lesson uses <a href="../lessons/#patrick-d">the two published opinions</a>.</p><p>If something here is wrong, <a href="https://github.com/DearMrFree/fathernewmexico/issues">say so on GitHub</a>.</p><p>For machines: <a href="records.json">the list</a> and <a href="text.json">the text</a>. The text of the papers was read by software from page images, so it has errors. The page images are the record.</p></div></section></main>
-{foot}<script src="records.js?v={hashlib.sha256(open(H+"/records/records.js","rb").read()).hexdigest()[:8]}"></script><script type="module" src="../count.js"></script></body></html>'''
+{foot}<script src="records.js?v={"0"}"></script><script type="module" src="../count.js"></script></body></html>'''
 page=re.sub(r'(<a href="\.\./join/">Join</a>)(?!<a href="\.\./records/)',r'\1<a href="../records/">Records</a>',page,count=1).replace('<a href="../records/">Records</a>','<a href="../records/" aria-current="page">Records</a>',1)
 assert '—' not in page
 open(H+'/records/index.html','w').write(page)
