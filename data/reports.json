@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "reports": [
+  {
+   "date": "2026-12-28",
+   "title": "Two court rules on checking citations start January 1",
+   "summary": "A Texas rule and a federal Tenth Circuit rule will each have filers certify that their citations were checked, starting January 1, 2027. We also added a Pennsylvania proposal, a Missouri proposal and a Montana vote. All five came before our first report and are new to our list. All three cases we follow have newer docket entries.",
+   "items": [
+    {
+     "kind": "rule",
+     "state": "TX",
+     "head": "Texas: Rule 13",
+     "what": "Texas’s two highest courts signed the order on December 4, 2026. From January 1, 2027, whoever signs a filing certifies that it was checked, and that its citations, quotations and holdings are not fabricated. A comment says the rule mainly responds to improper use of AI, but checking matters whether or not AI was used.",
+     "source": "https://www.txcourts.gov/media/1463808/269092.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "US",
+     "head": "Tenth Circuit: Rule 46.5(B)(4)",
+     "what": "The court published its final rules on November 20, 2026, and this one takes effect January 1, 2027. Filers certify that a human reviewed the paper and verified that its authorities exist, support the point and are quoted accurately. It covers every brief, motion or other paper, with or without AI.",
+     "source": "https://www.ca10.uscourts.gov/sites/ca10/files/clerk/2027Rules_Final_0.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "PA",
+     "head": "Pennsylvania: proposed AI certification",
+     "what": "A committee that advises the state supreme court proposed that people who use AI on a filing review what it produced and certify that they did. Comments closed November 24, 2026. The committee may revise the proposal or send it to the justices for a vote.",
+     "source": "https://levittownnow.com/2026/11/17/pa-may-require-lawyers-other-court-filers-to-verify-ai-generated-citations/"
+    },
+    {
+     "kind": "law",
+     "state": "MO",
+     "head": "Missouri: SJR 2",
+     "what": "Prefiled in the Senate on December 1, 2026. It would change how judges of the state supreme court and court of appeals are selected, and their terms. We read a one-line summary and not the full text.",
+     "source": "https://legiscan.com/MO/bill/SJR2/2027?guid=5EJP8pOD92zHFdktGYanJU"
+    },
+    {
+     "kind": "law",
+     "state": "MT",
+     "head": "Montana: CI-132",
+     "what": "Voters approved this change to the state constitution in November 2026, with 68 percent in favor. It requires that judicial elections remain nonpartisan, which state law already required.",
+     "source": "https://montanafreepress.org/2026/11/04/three-montana-ballot-initiatives-pass-by-large-margins/"
+    },
+    {
+     "kind": "case",
+     "case": "mobley-v-workday",
+     "state": "CA",
+     "head": "Mobley v. Workday, Inc.",
+     "what": "The docket lists a reply filed December 22, 2026, the plaintiffs’ due date on class certification. Motions on sealing and procedure followed on December 23. A December 24 entry is an order terminating motions, and the tracker had not read its text. A hearing is set for March 9, 2027.",
+     "source": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/"
+    },
+    {
+     "kind": "case",
+     "case": "barrows-v-humana",
+     "state": "KY",
+     "head": "Barrows v. Humana, Inc.",
+     "what": "A response to a motion was filed on December 11, 2026. The plaintiffs’ November 5 request to certify a class is pending. Humana’s response to it is due February 19, 2027, and the plaintiffs’ reply is due May 28, 2027.",
+     "source": "https://settlementinsight.com/humana-ai-lawsuit"
+    },
+    {
+     "kind": "case",
+     "case": "lokken-v-unitedhealth",
+     "state": "MN",
+     "head": "Estate of Lokken v. UnitedHealth Group, Inc.",
+     "what": "On November 5, 2026, the court set procedures for taking joint depositions of shared witnesses. On December 3, it allowed another lawyer to appear for the plaintiffs.",
+     "source": "https://ailawsuittracker.com/cases/estate-of-lokken-v-unitedhealth-group-0-23-cv-03514/"
+    }
+   ],
+   "missed": "We could not open the pages for South Carolina H 3028 or Missouri HJR 9 tonight, so their status was not rechecked. We could not open the official Pennsylvania notice and relied on a news report. Searches of 2027 bills in Texas, Virginia, Florida and Washington were partial. The case notes come from public trackers, and not from the filings themselves.",
+   "drafted": "Claude, an AI model made by Anthropic"
+  },
   {
    "date": "2026-12-27",
    "title": "Where things stand",

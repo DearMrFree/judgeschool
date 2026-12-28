@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "rows": [
   {
    "state": "NY",
    "number": "S 10741",
    "date": "2026-11-16",
    "topic": "AI and judges",
-   "status": "Introduced",
+   "status": "In the Senate Rules Committee",
    "what": "Would make it misconduct for a judge to knowingly or recklessly put fabricated legal authority in a ruling.",
-   "source": "https://www.usnews.com/news/us/articles/2026-11-17/new-york-bill-would-punish-judges-who-misuse-ai"
+   "source": "https://www.nysenate.gov/legislation/bills/2025/S10741"
   },
   {
    "state": "CA",
@@ -63,6 +63,51 @@
    "status": "Rejected by voters",
    "what": "Would have let voters elect supreme court justices. The nominating commission stays.",
    "source": "https://www.kmbc.com/article/kansas-voters-reject-constitutional-amendment-on-supreme-court-selection/73349981"
+  },
+  {
+   "state": "TX",
+   "number": "Rule 13 (Misc. Docket No. 26-9092)",
+   "date": "2026-12-04",
+   "topic": "AI and courts",
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A court rule. Whoever signs a filing certifies that it was checked and that its citations, quotations and holdings are not fabricated, with or without AI.",
+   "source": "https://www.txcourts.gov/media/1463808/269092.pdf"
+  },
+  {
+   "state": "US",
+   "number": "Tenth Circuit Rule 46.5(B)(4)",
+   "date": "2026-11-20",
+   "topic": "AI and courts",
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A federal appeals court rule. Filers certify that a human reviewed each paper and verified that its authorities exist, support the point and are quoted accurately.",
+   "source": "https://www.ca10.uscourts.gov/sites/ca10/files/clerk/2027Rules_Final_0.pdf"
+  },
+  {
+   "state": "PA",
+   "number": "Proposed AI certification",
+   "date": "2026-10-24",
+   "topic": "AI and courts",
+   "status": "Proposed, comments closed November 24, 2026",
+   "what": "Would require lawyers and people without lawyers who use AI on a filing to review what it produced and certify that they did.",
+   "source": "https://levittownnow.com/2026/11/17/pa-may-require-lawyers-other-court-filers-to-verify-ai-generated-citations/"
+  },
+  {
+   "state": "MO",
+   "number": "SJR 2",
+   "date": "2026-12-01",
+   "topic": "How judges are chosen",
+   "status": "Prefiled in the Senate",
+   "what": "Proposes to change how judges of the state supreme court and court of appeals are selected, and their terms.",
+   "source": "https://legiscan.com/MO/bill/SJR2/2027?guid=5EJP8pOD92zHFdktGYanJU"
+  },
+  {
+   "state": "MT",
+   "number": "CI-132",
+   "date": "2026-11-03",
+   "topic": "How judges are chosen",
+   "status": "Approved by voters",
+   "what": "Amends the state constitution to require that judicial elections remain nonpartisan.",
+   "source": "https://montanafreepress.org/2026/11/04/three-montana-ballot-initiatives-pass-by-large-margins/"
   }
  ]
 }
