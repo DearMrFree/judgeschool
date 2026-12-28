@@ -1,0 +1,14 @@
+name = "judgeschool-ballot"
+main = "worker.js"
+compatibility_date = "2026-08-01"
+
+[vars]
+HOSTS = "judgeschool.org,www.judgeschool.org"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "judgeschool"
+database_id = "FILL-IN-AFTER-CREATE"
+
+[triggers]
+crons = ["17 0 * * *"]

@@ -309,7 +309,7 @@ $('im-b').onclick=async()=>{const m=$('im-m');let o;try{const t=$('im').value;o=
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('card').textContent);$('copy').textContent='Copied'}catch{$('copy').textContent='Select the text to copy it'}};
 
 /* moving around */
-const OLD={why:'top',seat:'bench',lawreview:'review',before:'before'};
+const OLD={petition:'top',why:'top',seat:'bench',lawreview:'review',before:'before'};
 const HB=$('hb').innerHTML;const hero=()=>{const s=who(),any=COURSES.some(c=>work(c.n));if(!s&&!any){$('hb').innerHTML=HB;return}const nx=COURSES.find(c=>!passed(c.n))?.n;$('hb').innerHTML=`<a class="btn" href="#${nx?'course-'+nx:'examination'}">${nx?`Go on with ${esc(T(nx))}`:'Sit the examination'}</a><a class="btn quiet" href="#record">${s?`${esc(s.name)}’s record`:'My record'}</a>`};
 let at='';const draw=()=>{terms();hero();if(at==='record')record();if(at==='registrar')desk();const w=$('xg');if(/^course-/.test(at)&&w&&document.activeElement!==$('xa')&&!$('xa').value)course(+at.slice(7))};
 const bench=start({root:$('benchv'),use,go:h=>location.hash=h});

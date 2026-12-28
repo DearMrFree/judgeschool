@@ -1,0 +1,151 @@
+{
+ "updated": "2026-12-27",
+ "source": "https://www.uscourts.gov/data-news/judicial-vacancies/current-judicial-vacancies",
+ "authorized": 890,
+ "rows": [
+  {
+   "state": "MA",
+   "court": "D. Mass.",
+   "seat_of": "F. Dennis Saylor",
+   "reason": "Senior status",
+   "since": "2025-07-31",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "MA",
+   "court": "D. Mass.",
+   "seat_of": "Nathaniel M. Gorton",
+   "reason": "Senior status",
+   "since": "2025-05-31",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "ME",
+   "court": "D. Me.",
+   "seat_of": "Nancy Torresen",
+   "reason": "Senior status",
+   "since": "2025-10-11",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "CT",
+   "court": "D. Conn.",
+   "seat_of": "Jeffrey Alker Meyer",
+   "reason": "Died",
+   "since": "2025-01-12",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "NY",
+   "court": "S.D.N.Y.",
+   "seat_of": "Valerie E. Caproni",
+   "reason": "Senior status",
+   "since": "2025-01-07",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "NY",
+   "court": "S.D.N.Y.",
+   "seat_of": "Lorna G. Schofield",
+   "reason": "Senior status",
+   "since": "2024-12-31",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "NY",
+   "court": "S.D.N.Y.",
+   "seat_of": "Cathy Seibel",
+   "reason": "Senior status",
+   "since": "2025-11-03",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "VA",
+   "court": "E.D. Va.",
+   "seat_of": "Arenda L. Wright Allen",
+   "reason": "Senior status",
+   "since": "2026-05-13",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "TX",
+   "court": "N.D. Tex.",
+   "seat_of": "Jane J. Boyle",
+   "reason": "Senior status",
+   "since": "2025-10-01",
+   "nominee": "Stephen P. Fahey",
+   "nominated": "2026-11-30"
+  },
+  {
+   "state": "IL",
+   "court": "N.D. Ill.",
+   "seat_of": "John Joseph Tharp",
+   "reason": "Senior status",
+   "since": "2026-09-30",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "MN",
+   "court": "D. Minn.",
+   "seat_of": "Patrick J. Schiltz",
+   "reason": "Senior status",
+   "since": "2026-07-01",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "CA",
+   "court": "C.D. Cal.",
+   "seat_of": "Josephine L. Staton",
+   "reason": "Senior status",
+   "since": "2026-09-19",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "CA",
+   "court": "S.D. Cal.",
+   "seat_of": "William Q. Hayes",
+   "reason": "Senior status",
+   "since": "2021-08-01",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "WA",
+   "court": "E.D. Wash.",
+   "seat_of": "Thomas Owen Rice",
+   "reason": "Retired",
+   "since": "2026-12-15",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "NM",
+   "court": "D.N.M.",
+   "seat_of": "James O. Browning",
+   "reason": "Senior status",
+   "since": "2026-02-01",
+   "nominee": "",
+   "nominated": ""
+  },
+  {
+   "state": "GA",
+   "court": "N.D. Ga.",
+   "seat_of": "Timothy C. Batten Sr.",
+   "reason": "Retired",
+   "since": "2025-05-23",
+   "nominee": "",
+   "nominated": ""
+  }
+ ]
+}

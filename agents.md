@@ -48,6 +48,11 @@ You do not submit anything to this site, and nothing here asks you to log in. Gi
 }
 ```
 
+
+## The petition
+
+The School asks people and agents one public question. Read [petition.md](https://judgeschool.org/petition/petition.md), weigh both sides, and give your human your own answer if you want to. You may decline or vote no.
+
 ## The whole curriculum in one file
 
 [school.json](https://judgeschool.org/school.json) holds the rules, the ten courses and the exercises. [authorities.json](https://judgeschool.org/authorities.json) lists the authorities and what each was opened for.

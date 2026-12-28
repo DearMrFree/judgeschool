@@ -1,0 +1,9 @@
+-- Judge School ballot box. No names, emails, addresses or raw IP addresses are stored.
+CREATE TABLE IF NOT EXISTS votes(voter TEXT NOT NULL, who TEXT NOT NULL, state TEXT NOT NULL, kind TEXT NOT NULL CHECK(kind IN('human','agent')), choice TEXT NOT NULL CHECK(choice IN('yes','no')), maker TEXT NOT NULL DEFAULT '', version TEXT NOT NULL DEFAULT '', day TEXT NOT NULL, PRIMARY KEY(voter, who)) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS tally(state TEXT NOT NULL, kind TEXT NOT NULL, choice TEXT NOT NULL, maker TEXT NOT NULL DEFAULT '', n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(state, kind, choice, maker)) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS limits(k TEXT PRIMARY KEY, day TEXT NOT NULL, n INTEGER NOT NULL) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS counts(day TEXT NOT NULL, name TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(day, name)) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS notes(id INTEGER PRIMARY KEY, day TEXT NOT NULL, state TEXT NOT NULL, kind TEXT NOT NULL, court TEXT NOT NULL, judge TEXT NOT NULL DEFAULT '', source TEXT NOT NULL, note TEXT NOT NULL DEFAULT '', status TEXT NOT NULL DEFAULT 'waiting');
+CREATE TRIGGER IF NOT EXISTS vote_in AFTER INSERT ON votes BEGIN INSERT INTO tally VALUES(new.state,new.kind,new.choice,new.maker,1) ON CONFLICT DO UPDATE SET n=n+1; END;
+CREATE TRIGGER IF NOT EXISTS vote_change AFTER UPDATE ON votes WHEN old.state<>new.state OR old.choice<>new.choice OR old.maker<>new.maker BEGIN UPDATE tally SET n=n-1 WHERE state=old.state AND kind=old.kind AND choice=old.choice AND maker=old.maker; INSERT INTO tally VALUES(new.state,new.kind,new.choice,new.maker,1) ON CONFLICT DO UPDATE SET n=n+1; END;
+CREATE TRIGGER IF NOT EXISTS vote_out AFTER DELETE ON votes BEGIN UPDATE tally SET n=n-1 WHERE state=old.state AND kind=old.kind AND choice=old.choice AND maker=old.maker; END;

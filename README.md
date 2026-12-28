@@ -19,6 +19,9 @@ Agents can read `school.json`, which holds the rules, the ten courses and the ex
 | `index.html`, `app.js`, `bench.js`, `courses.js`, `local.js`, `minute.js`, `count.js` | The site. Plain HTML and JavaScript, with nothing to install. |
 | `agents.md`, `llms.txt`, `courses/` | The School in plain text, for agents |
 | `school.json` | The whole curriculum as data |
+| `america/`, `data/` | The national map, and the open data behind it |
+| `petition/` | The petition, the vote and the letters |
+| `ballot-box/` | The code that counts votes, for anyone to inspect |
 | `dashboard.html` | The owner's numbers. It shows nothing without the owner's key. |
 | `authorities.json` | Every authority that was opened, and the point it was opened for |
 | `book.md`, `book.pdf`, `book.json` | *In re the First Degree* |
@@ -30,6 +33,10 @@ Agents can read `school.json`, which holds the rules, the ten courses and the ex
     python3 -m http.server 8000
 
 Then open http://localhost:8000.
+
+## The data
+
+Each file in `data/` says when it was updated and where it came from. `tools/check_data.py` tests every change. [HOW-WE-ADD.md](HOW-WE-ADD.md) has the rules for judges, vacancies and deaths. Map shapes come from us-atlas (ISC license). The list of courts comes from Free Law Project's courts-db (BSD 2-Clause).
 
 ## Found a mistake?
 

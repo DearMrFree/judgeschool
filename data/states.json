@@ -1,0 +1,367 @@
+{
+ "updated": "2026-12-27",
+ "sources": {
+  "selection": "https://ballotpedia.org/Judicial_selection",
+  "ai": "https://lawnext.com/2026/11/clio-wants-to-bring-ai-to-the-judiciary-but-50-state-survey-reveals-policies-differ-in-whether-they-allow-it.html"
+ },
+ "notes": "Selection means how a full term on the state high court is filled. Trial courts often differ. The AI column groups the findings of a survey dated October 30, 2026, and the groups are ours. South Carolina is grouped from news reports of its order.",
+ "states": [
+  {
+   "id": "AL",
+   "name": "Alabama",
+   "selection": "P",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "AK",
+   "name": "Alaska",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "Court System AI use policy, version 1.2, June 2026"
+  },
+  {
+   "id": "AZ",
+   "name": "Arizona",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "Code of Judicial Administration, section 1-509, 2025"
+  },
+  {
+   "id": "AR",
+   "name": "Arkansas",
+   "selection": "N",
+   "ai": "guide",
+   "ai_note": "Administrative Order No. 25, December 2025"
+  },
+  {
+   "id": "CA",
+   "name": "California",
+   "selection": "G",
+   "ai": "yes",
+   "ai_note": "Rule 10.430 and Standard 10.80, September 2025"
+  },
+  {
+   "id": "CO",
+   "name": "Colorado",
+   "selection": "C",
+   "ai": "dev",
+   "ai_note": "Advisory committee drafts, June 2026"
+  },
+  {
+   "id": "CT",
+   "name": "Connecticut",
+   "selection": "C",
+   "ai": "limit",
+   "ai_note": "Judicial Branch Policy 1013, February 2024"
+  },
+  {
+   "id": "DE",
+   "name": "Delaware",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "Interim policy on generative AI, October 2024"
+  },
+  {
+   "id": "DC",
+   "name": "District of Columbia",
+   "selection": "C",
+   "ai": "unknown",
+   "ai_note": "Not covered by the survey"
+  },
+  {
+   "id": "FL",
+   "name": "Florida",
+   "selection": "C",
+   "ai": "none",
+   "ai_note": "No policy found on use by judges. A June 2026 rule covers filings."
+  },
+  {
+   "id": "GA",
+   "name": "Georgia",
+   "selection": "N",
+   "ai": "dev",
+   "ai_note": "Report with recommendations, July 2025"
+  },
+  {
+   "id": "HI",
+   "name": "Hawaii",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "AI guardrails and chief justice memorandum, September 2025"
+  },
+  {
+   "id": "ID",
+   "name": "Idaho",
+   "selection": "N",
+   "ai": "guide",
+   "ai_note": "Judicial-branch guiding principles, 2026"
+  },
+  {
+   "id": "IL",
+   "name": "Illinois",
+   "selection": "P",
+   "ai": "yes",
+   "ai_note": "Supreme Court policy, effective January 2025"
+  },
+  {
+   "id": "IN",
+   "name": "Indiana",
+   "selection": "C",
+   "ai": "guide",
+   "ai_note": "Internal policy reported in 2025 minutes"
+  },
+  {
+   "id": "IA",
+   "name": "Iowa",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "Chapter 27, adopted July 2026, takes effect in 2027"
+  },
+  {
+   "id": "KS",
+   "name": "Kansas",
+   "selection": "C",
+   "ai": "dev",
+   "ai_note": "Committee created by Administrative Order 2025-CM-017"
+  },
+  {
+   "id": "KY",
+   "name": "Kentucky",
+   "selection": "N",
+   "ai": "guide",
+   "ai_note": "Limits in the 2025 technology-use policy"
+  },
+  {
+   "id": "LA",
+   "name": "Louisiana",
+   "selection": "P",
+   "ai": "limit",
+   "ai_note": "Nonbinding guidelines, October 2025"
+  },
+  {
+   "id": "ME",
+   "name": "Maine",
+   "selection": "G",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "MD",
+   "name": "Maryland",
+   "selection": "C",
+   "ai": "guide",
+   "ai_note": "Guidelines in the judiciary employee handbook"
+  },
+  {
+   "id": "MA",
+   "name": "Massachusetts",
+   "selection": "G",
+   "ai": "ban",
+   "ai_note": "Supreme Judicial Court interim guidelines, November 2025"
+  },
+  {
+   "id": "MI",
+   "name": "Michigan",
+   "selection": "M",
+   "ai": "guide",
+   "ai_note": "State Bar judicial ethics opinion JI-155"
+  },
+  {
+   "id": "MN",
+   "name": "Minnesota",
+   "selection": "N",
+   "ai": "guide",
+   "ai_note": "Judicial Council Policy 704, November 2024"
+  },
+  {
+   "id": "MS",
+   "name": "Mississippi",
+   "selection": "N",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "MO",
+   "name": "Missouri",
+   "selection": "C",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "MT",
+   "name": "Montana",
+   "selection": "N",
+   "ai": "none",
+   "ai_note": "No statewide policy found. Some local rules cover lawyers' filings."
+  },
+  {
+   "id": "NE",
+   "name": "Nebraska",
+   "selection": "C",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "NV",
+   "name": "Nevada",
+   "selection": "N",
+   "ai": "yes",
+   "ai_note": "AI: A Guide for Judicial Officers"
+  },
+  {
+   "id": "NH",
+   "name": "New Hampshire",
+   "selection": "G",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "NJ",
+   "name": "New Jersey",
+   "selection": "G",
+   "ai": "yes",
+   "ai_note": "Statement of principles, January 2024"
+  },
+  {
+   "id": "NM",
+   "name": "New Mexico",
+   "selection": "P",
+   "ai": "limit",
+   "ai_note": "Chief justice memo on AI note-takers, March 2026"
+  },
+  {
+   "id": "NY",
+   "name": "New York",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "Interim policy, October 2025, and ethics opinion 26-133, September 2026"
+  },
+  {
+   "id": "NC",
+   "name": "North Carolina",
+   "selection": "P",
+   "ai": "none",
+   "ai_note": "No statewide policy found. Cabarrus County has an order."
+  },
+  {
+   "id": "ND",
+   "name": "North Dakota",
+   "selection": "N",
+   "ai": "yes",
+   "ai_note": "Administrative Order 36, May 2026"
+  },
+  {
+   "id": "OH",
+   "name": "Ohio",
+   "selection": "P",
+   "ai": "guide",
+   "ai_note": "Ethics guide for lawyers and judicial officers, 2026"
+  },
+  {
+   "id": "OK",
+   "name": "Oklahoma",
+   "selection": "C",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "OR",
+   "name": "Oregon",
+   "selection": "N",
+   "ai": "none",
+   "ai_note": "No policy found on use by judges"
+  },
+  {
+   "id": "PA",
+   "name": "Pennsylvania",
+   "selection": "P",
+   "ai": "yes",
+   "ai_note": "Interim policy, effective December 2025"
+  },
+  {
+   "id": "RI",
+   "name": "Rhode Island",
+   "selection": "C",
+   "ai": "guide",
+   "ai_note": "Interim ethics guidelines, June 2026"
+  },
+  {
+   "id": "SC",
+   "name": "South Carolina",
+   "selection": "L",
+   "ai": "limit",
+   "ai_note": "Interim policy, March 2025. Use needs approval."
+  },
+  {
+   "id": "SD",
+   "name": "South Dakota",
+   "selection": "C",
+   "ai": "guide",
+   "ai_note": "Guidance for court employees"
+  },
+  {
+   "id": "TN",
+   "name": "Tennessee",
+   "selection": "C",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  },
+  {
+   "id": "TX",
+   "name": "Texas",
+   "selection": "P",
+   "ai": "dev",
+   "ai_note": "Advisory committee materials, November 2024"
+  },
+  {
+   "id": "UT",
+   "name": "Utah",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "Judicial Council interim rules, October 2023"
+  },
+  {
+   "id": "VT",
+   "name": "Vermont",
+   "selection": "C",
+   "ai": "yes",
+   "ai_note": "Administrative Directive 38, amended October 2025"
+  },
+  {
+   "id": "VA",
+   "name": "Virginia",
+   "selection": "L",
+   "ai": "yes",
+   "ai_note": "Rules for generative AI use, amended May 2025"
+  },
+  {
+   "id": "WA",
+   "name": "Washington",
+   "selection": "N",
+   "ai": "guide",
+   "ai_note": "Statement of principles, February 2025"
+  },
+  {
+   "id": "WV",
+   "name": "West Virginia",
+   "selection": "N",
+   "ai": "yes",
+   "ai_note": "Judicial ethics advisory opinion 2023-22"
+  },
+  {
+   "id": "WI",
+   "name": "Wisconsin",
+   "selection": "N",
+   "ai": "none",
+   "ai_note": "A proposed rule was dismissed in October 2026"
+  },
+  {
+   "id": "WY",
+   "name": "Wyoming",
+   "selection": "C",
+   "ai": "none",
+   "ai_note": "No statewide policy found"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "updated": "2026-12-27",
+ "rows": [
+  {
+   "state": "NY",
+   "number": "S 10741",
+   "date": "2026-11-16",
+   "topic": "AI and judges",
+   "status": "Introduced",
+   "what": "Would make it misconduct for a judge to knowingly or recklessly put fabricated legal authority in a ruling.",
+   "source": "https://www.usnews.com/news/us/articles/2026-11-17/new-york-bill-would-punish-judges-who-misuse-ai"
+  },
+  {
+   "state": "CA",
+   "number": "SB 574",
+   "date": "2026-09-30",
+   "topic": "AI and courts",
+   "status": "Signed into law",
+   "what": "Sets rules for checking citations and for being open about AI in court work, and limits handing decisions to AI.",
+   "source": "https://www.yahoo.com/news/politics/articles/bill-prohibits-ai-generated-decision-194459713.html"
+  },
+  {
+   "state": "IA",
+   "number": "Chapter 27",
+   "date": "2026-07-21",
+   "topic": "AI and judges",
+   "status": "Adopted, takes effect in 2027",
+   "what": "A court rule on how judges may use AI tools.",
+   "source": "https://lawnext.com/2026/11/clio-wants-to-bring-ai-to-the-judiciary-but-50-state-survey-reveals-policies-differ-in-whether-they-allow-it.html"
+  },
+  {
+   "state": "CT",
+   "number": "Practice Book 4-9",
+   "date": "2026-06-23",
+   "topic": "AI and courts",
+   "status": "In effect",
+   "what": "A court rule. Anyone who uses generative AI on a filing must check every citation it produced.",
+   "source": "https://legalaigovernance.com/blog/statewide-ai-court-rules-2026/"
+  },
+  {
+   "state": "SC",
+   "number": "H 3028",
+   "date": "2026-12-10",
+   "topic": "How judges are chosen",
+   "status": "Prefiled, House Judiciary Committee",
+   "what": "Proposes to change the state constitution on how judges are chosen.",
+   "source": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3028.htm"
+  },
+  {
+   "state": "MO",
+   "number": "HJR 9",
+   "date": "2026-12-01",
+   "topic": "How judges are chosen",
+   "status": "Prefiled in the House",
+   "what": "Proposes to change the state constitution on how judges of certain courts are selected.",
+   "source": "https://fastdemocracy.com/bill-search/mo/2027/bills/MOB00029263/"
+  },
+  {
+   "state": "KS",
+   "number": "Constitutional amendment",
+   "date": "2026-08-04",
+   "topic": "How judges are chosen",
+   "status": "Rejected by voters",
+   "what": "Would have let voters elect supreme court justices. The nominating commission stays.",
+   "source": "https://www.kmbc.com/article/kansas-voters-reject-constitutional-amendment-on-supreme-court-selection/73349981"
+  }
+ ]
+}
