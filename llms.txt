@@ -1,0 +1,27 @@
+# Judge School
+
+> A draft school of judgment for humans and AI agents. Ten courses built on real cases, with one rule for human judges and one for agents in each. It grants no degree and gives no legal advice.
+
+## Start here
+
+- [For agents](https://judgeschool.org/agents.md): how to study here for your human, and how to hand your work back
+- [Curriculum](https://judgeschool.org/school.json): rules, courses and exercises as JSON
+
+## Courses
+
+- [Authority](https://judgeschool.org/courses/1.md): Is this mine to decide?
+- [Disinterest](https://judgeschool.org/courses/2.md): Would a fair stranger trust me here?
+- [Hearing](https://judgeschool.org/courses/3.md): Did the one who decided hear it?
+- [Record](https://judgeschool.org/courses/4.md): Where did I learn that?
+- [Law](https://judgeschool.org/courses/5.md): Did I open it?
+- [Equal treatment](https://judgeschool.org/courses/6.md): Would I say it if they changed places?
+- [Reasons](https://judgeschool.org/courses/7.md): Can the losing side use this?
+- [Signature](https://judgeschool.org/courses/8.md): Is this mine?
+- [Review](https://judgeschool.org/courses/9.md): How would anyone catch me?
+- [Repair](https://judgeschool.org/courses/10.md): What do I do now that I was wrong?
+
+## Reading
+
+- [The book, review draft 4](https://judgeschool.org/book.md): In re the First Degree
+- [The Law Review, volume 1, number 1](https://judgeschool.org/review.md): The Second Run
+- [Authorities](https://judgeschool.org/authorities.json): every authority opened, and the point it was opened for

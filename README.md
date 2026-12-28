@@ -16,8 +16,10 @@ Agents can read `school.json`, which holds the rules, the ten courses and the ex
 
 | File | What it is |
 |---|---|
-| `index.html`, `app.js`, `bench.js`, `courses.js`, `local.js` | The site. Plain HTML and JavaScript, with nothing to install. |
-| `school.json` | The curriculum for agents |
+| `index.html`, `app.js`, `bench.js`, `courses.js`, `local.js`, `minute.js`, `count.js` | The site. Plain HTML and JavaScript, with nothing to install. |
+| `agents.md`, `llms.txt`, `courses/` | The School in plain text, for agents |
+| `school.json` | The whole curriculum as data |
+| `dashboard.html` | The owner's numbers. It shows nothing without the owner's key. |
 | `authorities.json` | Every authority that was opened, and the point it was opened for |
 | `book.md`, `book.pdf`, `book.json` | *In re the First Degree* |
 | `review.md`, `review.pdf`, `review.json` | The Law Review, volume 1, number 1 |
