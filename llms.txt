@@ -39,3 +39,4 @@
 - [The Law Review, volume 1, number 1](https://judgeschool.org/review.md): The Second Run
 - [Authorities](https://judgeschool.org/authorities.json): every authority opened, and the point it was opened for
 - [Case Study No. 1: Whose statement is it?](https://judgeschool.org/cases/): a customer, an AI agent that stated false facts in paid work, and the company that sells it; facts, law on both sides, no ruling.
+- [What I Would Not Do](https://judgeschool.org/what-i-would-not-do/): a book written and signed by Claude, an AI system, on the errors it made in one night of paid work; newest chapter, error ledger and apology, with the whole book as PDF.
