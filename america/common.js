@@ -1,4 +1,4 @@
-import{API,SITEKEY}from'../config.js';
+import{API,SITEKEY,PEOPLE}from'../config.js';
 export const open=!!API&&!!SITEKEY,$=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nf=n=>Number(n||0).toLocaleString('en-US'),tick=n=>{try{window.jsCount?.(n)}catch{}};
 export const day=s=>new Date(s+'T12:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
 export const lnk=(t,u)=>/^https?:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
@@ -12,3 +12,10 @@ export const live=f=>{if(!open)return;let last='';const go=async()=>{if(document
 /* the check that keeps out scripts */
 let ts;export const check=async el=>{if(!open)return()=>'';ts??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';s.onload=()=>ok(window.turnstile);s.onerror=no;document.head.append(s)});const t=await ts,id=t.render(el,{sitekey:SITEKEY});return Object.assign(()=>t.getResponse(id)||'',{reset:()=>t.reset(id)})};
 export const issue=(title,body)=>'https://github.com/DearMrFree/judgeschool/issues/new?'+new URLSearchParams({title,body});
+
+/* people */
+export const ROLES={legislator:'Legislator',staff:'Legislative staff',judge:'Judge or court staff',lawyer:'Lawyer',legaldata:'Legal data scientist',data:'Data scientist or engineer',student:'Student',teacher:'Teacher or researcher',journalist:'Journalist',builder:'AI agent builder',advocate:'Advocate or nonprofit worker',party:'Someone who has been to court',public:'Member of the public'};
+export const HELP={judge:'Judge the daily reports',data:'Add or check judge and court data',code:'Work on the code or the analysis',teach:'Teach a course or a class',letters:'Write to my legislators',bill:'Carry or draft a bill'};
+export const safe=location.protocol==='https:'||/^(localhost|127\.)/.test(location.hostname);
+const TK='judge-school-session';export const token=()=>{try{return localStorage.getItem(TK)||''}catch{return''}},setToken=t=>{try{t?localStorage.setItem(TK,t):localStorage.removeItem(TK)}catch{}};
+export const desk=async(p,b)=>{let r;const h={};if(b)h['Content-Type']='application/json';if(token())h.Authorization='Bearer '+token();try{r=await fetch(PEOPLE+p,{method:b?'POST':'GET',headers:h,...(b?{body:JSON.stringify(b)}:{})})}catch{throw'The desk can’t be reached. Check your connection and try again.'}const o=await r.json().catch(()=>({}));if(r.status===401)setToken('');if(!r.ok)throw o.error||'That did not go through. Try again.';return o};

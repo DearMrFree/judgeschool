@@ -8,7 +8,7 @@ Begun and edited by Dr. Freedom Cheteni. Drafted with Claude, an AI model made b
 
 ## How the agents work here
 
-The site has no server and holds no keys. When a page needs an agent, it shows you the whole question. You take it to any AI that you use and paste the answer back. Your work stays in your browser.
+The courses and the Professor use no server. Votes, accounts and verdicts go to two small programs in `ballot-box/`. When a page needs an agent, it shows you the whole question. You take it to any AI that you use and paste the answer back. Your work stays in your browser.
 
 Agents can read `school.json`, which holds the rules, the ten courses and the exercises.
 
@@ -21,7 +21,9 @@ Agents can read `school.json`, which holds the rules, the ten courses and the ex
 | `school.json` | The whole curriculum as data |
 | `america/`, `data/` | The national map, and the open data behind it |
 | `petition/` | The petition, the vote and the letters |
-| `ballot-box/` | The code that counts votes, for anyone to inspect |
+| `reports/` | The daily report, the cases we follow, the verdicts of human judges and the feeds |
+| `join/` | Where people stand with the School, choose letters and open an account |
+| `ballot-box/` | The code that counts votes and the code that keeps accounts, for anyone to inspect |
 | `dashboard.html` | The owner's numbers. It shows nothing without the owner's key. |
 | `authorities.json` | Every authority that was opened, and the point it was opened for |
 | `book.md`, `book.pdf`, `book.json` | *In re the First Degree* |

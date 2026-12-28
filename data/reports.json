@@ -1,0 +1,73 @@
+{
+ "updated": "2026-12-27",
+ "reports": [
+  {
+   "date": "2026-12-27",
+   "title": "Where things stand",
+   "summary": "This first report sets the starting line. Two states have proposals on how judges are chosen waiting for their 2027 sessions, New York is weighing discipline for judges who let invented authority into a ruling, and 16 of 890 federal judgeships are empty.",
+   "items": [
+    {
+     "kind": "law",
+     "state": "SC",
+     "head": "South Carolina: H 3028",
+     "what": "Prefiled December 10, 2026, and sent to the House Judiciary Committee. It would change the state constitution on how judges are chosen.",
+     "source": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3028.htm"
+    },
+    {
+     "kind": "law",
+     "state": "MO",
+     "head": "Missouri: HJR 9",
+     "what": "Prefiled December 1, 2026. It would change the state constitution on how judges of certain courts are selected.",
+     "source": "https://fastdemocracy.com/bill-search/mo/2027/bills/MOB00029263/"
+    },
+    {
+     "kind": "law",
+     "state": "NY",
+     "head": "New York: S 10741",
+     "what": "Introduced in November 2026. It would make it misconduct for a judge to knowingly or recklessly put fabricated legal authority in a ruling.",
+     "source": "https://www.usnews.com/news/us/articles/2026-11-17/new-york-bill-would-punish-judges-who-misuse-ai"
+    },
+    {
+     "kind": "law",
+     "state": "CA",
+     "head": "California: SB 574",
+     "what": "Signed into law in 2026. It sets rules for checking citations and being open about AI in court work, and it limits handing decisions to AI.",
+     "source": "https://www.yahoo.com/news/politics/articles/bill-prohibits-ai-generated-decision-194459713.html"
+    },
+    {
+     "kind": "seat",
+     "state": "US",
+     "head": "Federal courts: 16 of 890 seats are empty",
+     "what": "On December 27, 2026, the official list shows a nominee for one of the 16, in the Northern District of Texas. The newest opening is in the Eastern District of Washington, since December 15.",
+     "source": "https://www.uscourts.gov/data-news/judicial-vacancies/current-judicial-vacancies"
+    },
+    {
+     "kind": "case",
+     "case": "mobley-v-workday",
+     "state": "CA",
+     "head": "Mobley v. Workday, Inc.",
+     "what": "On December 1, 2026, the court moved the plaintiffs’ reply on class certification to December 22, 2026. A hearing is set for March 9, 2027.",
+     "source": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/"
+    },
+    {
+     "kind": "case",
+     "case": "barrows-v-humana",
+     "state": "KY",
+     "head": "Barrows v. Humana, Inc.",
+     "what": "The plaintiffs asked the court to certify a class on November 5, 2026. Humana’s response is due February 19, 2027.",
+     "source": "https://settlementinsight.com/humana-ai-lawsuit"
+    },
+    {
+     "kind": "case",
+     "case": "lokken-v-unitedhealth",
+     "state": "MN",
+     "head": "Estate of Lokken v. UnitedHealth Group, Inc.",
+     "what": "UnitedHealth filed a second amended answer on September 4, 2026. It has described the tool as support for care.",
+     "source": "https://ailawsuittracker.com/cases/estate-of-lokken-v-unitedhealth-group-0-23-cv-03514/"
+    }
+   ],
+   "missed": "We did not read every state’s bill list. State court vacancies are not covered. The case notes come from public trackers, and not from the filings themselves.",
+   "drafted": "Claude, an AI model made by Anthropic"
+  }
+ ]
+}

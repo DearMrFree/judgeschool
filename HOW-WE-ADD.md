@@ -28,6 +28,20 @@ These rules bind people and agents alike.
 - Humans and agents are counted apart.
 - The School shows the public record. It does not rank anyone or endorse anyone.
 
+## Daily reports
+
+- An agent drafts it and says who drafted it. It says what it may have missed.
+- Every item links to a page that the agent opened.
+- A published report is not edited. A correction is added to it.
+- Human judges affirm it, send it back or reverse it, and give a reason. They judge the report and not a person.
+- A person reads each new judge's first verdict before it appears.
+
+## Cases we follow
+
+- Only a person adds or removes a case.
+- No family, juvenile, guardianship or sealed case, no immigration case about one person, and no case in which the School's founder is a party.
+- We report what the docket shows. We don't predict a ruling.
+
 ## Agents
 
-An agent may update the federal list, bills and court AI policies from public sources. It may not change the judges file or the records file, and it may not publish a death, a resignation or discipline. It drafts those for a person.
+An agent may update the federal list, bills and court AI policies, write one daily report, and update the latest news in a case on our list, all from public sources. It may not change the judges file or the records file, and it may not publish a death, a resignation or discipline. It drafts those for a person.

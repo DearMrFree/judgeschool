@@ -1,0 +1,39 @@
+{
+ "updated": "2026-12-27",
+ "rule": "Only a person may add or remove a case. No family, juvenile, guardianship or sealed case, no immigration case about one person, and no case in which the School's founder is a party.",
+ "rows": [
+  {
+   "id": "mobley-v-workday",
+   "name": "Mobley v. Workday, Inc.",
+   "court": "U.S. District Court, Northern District of California",
+   "number": "3:23-cv-00770",
+   "question": "Can a company that sells hiring software answer for whom it screens out?",
+   "last": "On December 1, 2026, the court moved the plaintiffs’ reply on class certification to December 22, 2026. A hearing is set for March 9, 2027.",
+   "last_date": "2026-12-01",
+   "link": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/",
+   "read": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/"
+  },
+  {
+   "id": "barrows-v-humana",
+   "name": "Barrows v. Humana, Inc.",
+   "court": "U.S. District Court, Western District of Kentucky",
+   "number": "3:23-cv-00654",
+   "question": "May an insurer let a computer program decide when a patient’s care should stop?",
+   "last": "The plaintiffs asked the court to certify a class on November 5, 2026. Humana’s response is due February 19, 2027.",
+   "last_date": "2026-11-05",
+   "link": "https://www.courtlistener.com/docket/68084618/barrows-v-humana-inc/",
+   "read": "https://settlementinsight.com/humana-ai-lawsuit"
+  },
+  {
+   "id": "lokken-v-unitedhealth",
+   "name": "Estate of Lokken v. UnitedHealth Group, Inc.",
+   "court": "U.S. District Court, District of Minnesota",
+   "number": "0:23-cv-03514",
+   "question": "Did a prediction tool take the place of the doctor’s judgment?",
+   "last": "UnitedHealth filed a second amended answer on September 4, 2026. It has described the tool as support for care.",
+   "last_date": "2026-09-04",
+   "link": "https://ailawsuittracker.com/cases/estate-of-lokken-v-unitedhealth-group-0-23-cv-03514/",
+   "read": "https://ailawsuittracker.com/cases/estate-of-lokken-v-unitedhealth-group-0-23-cv-03514/"
+  }
+ ]
+}
