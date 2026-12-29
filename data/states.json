@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "sources": {
   "selection": "https://ballotpedia.org/Judicial_selection",
   "ai": "https://lawnext.com/2026/11/clio-wants-to-bring-ai-to-the-judiciary-but-50-state-survey-reveals-policies-differ-in-whether-they-allow-it.html"
@@ -228,7 +228,7 @@
    "name": "New Mexico",
    "selection": "P",
    "ai": "limit",
-   "ai_note": "Chief justice memo on AI note-takers, March 2026"
+   "ai_note": "Supreme Court AI guidelines for the judiciary, December 2026, and chief justice memo on AI note-takers, March 2026"
   },
   {
    "id": "NY",

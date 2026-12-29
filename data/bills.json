@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "rows": [
   {
    "state": "NY",
@@ -43,7 +43,7 @@
    "date": "2026-12-10",
    "topic": "How judges are chosen",
    "status": "Prefiled, House Judiciary Committee",
-   "what": "Proposes to change the state constitution on how judges are chosen.",
+   "what": "Proposes to change the state constitution so that the governor appoints supreme court, appeals court and circuit judges with the consent of the General Assembly, which elects justices now.",
    "source": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3028.htm"
   },
   {
@@ -108,6 +108,69 @@
    "status": "Approved by voters",
    "what": "Amends the state constitution to require that judicial elections remain nonpartisan.",
    "source": "https://montanafreepress.org/2026/11/04/three-montana-ballot-initiatives-pass-by-large-margins/"
+  },
+  {
+   "state": "NM",
+   "number": "Order S-1-AO-2026-00030",
+   "date": "2026-12-04",
+   "topic": "AI and judges",
+   "status": "Adopted December 4, 2026",
+   "what": "A state supreme court order adopting AI guidelines in three parts: for the judiciary, for people without lawyers, and for lawyers.",
+   "source": "https://sixthdistrict.nmcourts.gov/nm-supreme-courts-issues-guidelines-for-ai-use/"
+  },
+  {
+   "state": "OR",
+   "number": "ORAP 1.40(5)",
+   "date": "2026-12-23",
+   "topic": "AI and courts",
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A state appellate rule. Whoever signs a filing certifies that it contains no fabricated authority, whether created by AI or otherwise.",
+   "source": "https://www.courts.oregon.gov/rules/ORAP/ORAP-2027-FullPermanentAndTempAmendments.pdf"
+  },
+  {
+   "state": "US",
+   "number": "D.N.J. Standing Order 2026-05",
+   "date": "2026-12-21",
+   "topic": "AI and courts",
+   "status": "In effect",
+   "what": "An order of the federal trial court in New Jersey. It reminds filers that they answer for the accuracy of what they sign, even if AI drafted part of it. It does not restrict AI use.",
+   "source": "https://www.jdsupra.com/legalnews/district-of-new-jersey-issues-standing-2095829/"
+  },
+  {
+   "state": "TN",
+   "number": "HJR 13",
+   "date": "2026-12-17",
+   "topic": "How judges are chosen",
+   "status": "Filed for introduction in the House",
+   "what": "Proposes to change the state constitution to move elections for judges and other civil officers, except property assessors, from August to November.",
+   "source": "https://legiscan.com/TN/bill/HJR0013/2027?guid=1FOQQf8Wsi9QYiZzyVy9z5"
+  },
+  {
+   "state": "MD",
+   "number": "Rule 1-311 (229th Report)",
+   "date": "2026-10-20",
+   "topic": "AI and courts",
+   "status": "Proposed, court meeting set for January 5, 2027",
+   "what": "Would provide that a lawyer who signs a filing confirms that each legal authority cited exists and is authentic.",
+   "source": "https://www.mdcourts.gov/sites/default/files/rules/reports/229threport.pdf"
+  },
+  {
+   "state": "MO",
+   "number": "SB 1",
+   "date": "2026-12-01",
+   "topic": "How judges are chosen",
+   "status": "Prefiled in the Senate",
+   "what": "Would change provisions on courts, including appeals of preliminary injunctions and the election of judges.",
+   "source": "https://fastdemocracy.com/bill-search/mo/2027/bills/MOB00029806/"
+  },
+  {
+   "state": "OK",
+   "number": "State Question 845",
+   "date": "2026-11-03",
+   "topic": "How judges are chosen",
+   "status": "Rejected by voters",
+   "what": "Would have changed who may serve on the Judicial Nominating Commission, which sends the governor names for judgeships.",
+   "source": "https://oklahomavoice.com/2026/11/03/voters-give-thumbs-down-to-oklahoma-legislatures-attempt-to-reform-judiciary-selections/"
   }
  ]
 }

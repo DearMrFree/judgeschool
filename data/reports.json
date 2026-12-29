@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "reports": [
+  {
+   "date": "2026-12-29",
+   "title": "New Mexico adopts AI guidelines, and Oregon’s rule starts January 1",
+   "summary": "New Mexico’s supreme court adopted AI guidelines that include a part for the judiciary. An Oregon rule on fabricated authority starts January 1, 2027, and Maryland’s high court meets January 5 with a proposed rule on its list. Most of these events came before our last report and are new to our list.",
+   "items": [
+    {
+     "kind": "rule",
+     "state": "NM",
+     "head": "New Mexico: Order S-1-AO-2026-00030",
+     "what": "The state supreme court adopted AI guidelines on December 4, 2026. They have three parts: one for the judiciary, one for people without lawyers and one for lawyers. We read a court page announcing them, and could not open the guidelines themselves.",
+     "source": "https://sixthdistrict.nmcourts.gov/nm-supreme-courts-issues-guidelines-for-ai-use/"
+    },
+    {
+     "kind": "rule",
+     "state": "OR",
+     "head": "Oregon: appellate Rule 1.40(5)",
+     "what": "From January 1, 2027, whoever signs a filing in Oregon’s appellate courts certifies that it contains no fabricated authority. The rule covers fake legal or factual content, “whether created by artificial intelligence or otherwise.”",
+     "source": "https://www.courts.oregon.gov/rules/ORAP/ORAP-2027-FullPermanentAndTempAmendments.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "US",
+     "head": "Federal court in New Jersey: Standing Order 2026-05",
+     "what": "The chief judge signed this order on December 21, 2026, and it took effect at once. It reminds lawyers and people without lawyers that whoever signs a filing answers for its accuracy, even if AI drafted part of it. It does not restrict the use of AI. We read a law firm’s summary and not the order.",
+     "source": "https://www.jdsupra.com/legalnews/district-of-new-jersey-issues-standing-2095829/"
+    },
+    {
+     "kind": "rule",
+     "state": "MD",
+     "head": "Maryland: proposed change to Rule 1-311",
+     "what": "A rules committee proposed on October 20, 2026, that a lawyer who signs a filing confirms that each legal authority cited exists and is authentic. Comments closed November 19. The court’s rules page lists an open meeting on this report for January 5, 2027.",
+     "source": "https://www.mdcourts.gov/sites/default/files/rules/reports/229threport.pdf"
+    },
+    {
+     "kind": "law",
+     "state": "TN",
+     "head": "Tennessee: HJR 13 and SJR 2",
+     "what": "Filed December 17 and 16, 2026. They would change the state constitution to move most county and judicial elections from August to November, starting in 2034. An earlier version passed both chambers in 2026. This one needs a two-thirds vote in each chamber, and then a statewide vote in 2030.",
+     "source": "https://www.bbbtv12.com/2026/12/tennessee-lawmakers-propose-moving-county-and-judicial-elections-from-august-to-november/"
+    },
+    {
+     "kind": "law",
+     "state": "MO",
+     "head": "Missouri: SB 1",
+     "what": "Prefiled in the Senate on December 1, 2026. It would change provisions on courts, including appeals of preliminary injunctions and the election of judges. We read a one-line summary and not the full text.",
+     "source": "https://fastdemocracy.com/bill-search/mo/2027/bills/MOB00029806/"
+    },
+    {
+     "kind": "law",
+     "state": "SC",
+     "head": "South Carolina: H 3028, a closer look",
+     "what": "We listed this proposal before without its details. It would have the governor appoint supreme court, appeals court and circuit judges with the consent of the General Assembly, and hold a retention vote after their first two years. It would also repeal the requirement for a Judicial Merit Selection Commission.",
+     "source": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3028.htm"
+    },
+    {
+     "kind": "law",
+     "state": "OK",
+     "head": "Oklahoma: State Question 845",
+     "what": "Voters rejected this change to the state constitution on November 3, 2026. It would have changed who may serve on the Judicial Nominating Commission, which sends the governor three names for a judgeship.",
+     "source": "https://oklahomavoice.com/2026/11/03/voters-give-thumbs-down-to-oklahoma-legislatures-attempt-to-reform-judiciary-selections/"
+    }
+   ],
+   "missed": "The copy of the federal vacancy list we could open was from December 27, so we did not recheck it for later changes. It matched our list. No case we follow showed a docket entry dated after those in our last report. Searches of 2027 bills in Arizona, Georgia, Kentucky, New Hampshire, Utah and Wyoming were partial and gave us nothing to add. Some pages we read were saved copies up to several weeks old.",
+   "drafted": "Claude, an AI model made by Anthropic"
+  },
   {
    "date": "2026-12-28",
    "title": "Two court rules on checking citations start January 1",

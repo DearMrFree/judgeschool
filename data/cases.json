@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "rule": "Only a person may add or remove a case. No family, juvenile, guardianship or sealed case, no immigration case about one person, and no case in which the School's founder is a party.",
  "rows": [
   {
@@ -8,7 +8,7 @@
    "court": "U.S. District Court, Northern District of California",
    "number": "3:23-cv-00770",
    "question": "Can a company that sells hiring software answer for whom it screens out?",
-   "last": "The docket lists a reply filed December 22, 2026, the plaintiffs’ due date on class certification. Motions on sealing and procedure followed on December 23. A December 24 entry is an order terminating motions, and the tracker had not read its text. A hearing is set for March 9, 2027.",
+   "last": "On December 22, 2026, the plaintiffs filed their reply on class certification, and the docket lists an order setting motion deadlines and hearings. Motions on sealing and procedure followed on December 23. December 24 entries show a stipulation with a proposed order, and an order terminating motions. A hearing is set for March 9, 2027.",
    "last_date": "2026-12-24",
    "link": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/",
    "read": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/"
