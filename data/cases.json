@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "rule": "Only a person may add or remove a case. No family, juvenile, guardianship or sealed case, no immigration case about one person, and no case in which the School's founder is a party.",
  "rows": [
   {
@@ -8,8 +8,8 @@
    "court": "U.S. District Court, Northern District of California",
    "number": "3:23-cv-00770",
    "question": "Can a company that sells hiring software answer for whom it screens out?",
-   "last": "On December 22, 2026, the plaintiffs filed their reply on class certification, and the docket lists an order setting motion deadlines and hearings. Motions on sealing and procedure followed on December 23. December 24 entries show a stipulation with a proposed order, and an order terminating motions. A hearing is set for March 9, 2027.",
-   "last_date": "2026-12-24",
+   "last": "On December 28, 2026, a motion was filed asking the court to consider whether another party’s material should be sealed. The plaintiffs filed their reply on class certification on December 22. A hearing is set for March 9, 2027, on class certification and on Workday’s motion to decertify the age-claim collective.",
+   "last_date": "2026-12-28",
    "link": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/",
    "read": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/"
   },

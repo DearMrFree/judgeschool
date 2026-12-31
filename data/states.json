@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "sources": {
   "selection": "https://ballotpedia.org/Judicial_selection",
   "ai": "https://lawnext.com/2026/11/clio-wants-to-bring-ai-to-the-judiciary-but-50-state-survey-reveals-policies-differ-in-whether-they-allow-it.html"
@@ -66,8 +66,8 @@
    "id": "DC",
    "name": "District of Columbia",
    "selection": "C",
-   "ai": "unknown",
-   "ai_note": "Not covered by the survey"
+   "ai": "yes",
+   "ai_note": "DC Courts AI Internal Use Policy, May 2025. It covers judicial officers."
   },
   {
    "id": "FL",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "rows": [
   {
    "state": "NY",
@@ -15,18 +15,18 @@
    "number": "SB 574",
    "date": "2026-09-30",
    "topic": "AI and courts",
-   "status": "Signed into law",
-   "what": "Sets rules for checking citations and for being open about AI in court work, and limits handing decisions to AI.",
-   "source": "https://www.yahoo.com/news/politics/articles/bill-prohibits-ai-generated-decision-194459713.html"
+   "status": "Signed into law, takes effect January 1, 2027",
+   "what": "Lawyers must verify what AI produces, protect confidential information and tell the court when they used AI. Arbitrators may not hand any part of a decision to AI.",
+   "source": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb574"
   },
   {
    "state": "IA",
    "number": "Chapter 27",
    "date": "2026-07-21",
    "topic": "AI and judges",
-   "status": "Adopted, takes effect in 2027",
-   "what": "A court rule on how judges may use AI tools.",
-   "source": "https://lawnext.com/2026/11/clio-wants-to-bring-ai-to-the-judiciary-but-50-state-survey-reveals-policies-differ-in-whether-they-allow-it.html"
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A court rule. Judges may not hand decisions to AI, must see that sources are verified, and may use only approved tools with judicial case information.",
+   "source": "https://www.iowacourts.gov/static/media/cms/072126_Chapter_27_Rules_A2DADF04FCF49.pdf"
   },
   {
    "state": "CT",
@@ -114,9 +114,9 @@
    "number": "Order S-1-AO-2026-00030",
    "date": "2026-12-04",
    "topic": "AI and judges",
-   "status": "Adopted December 4, 2026",
-   "what": "A state supreme court order adopting AI guidelines in three parts: for the judiciary, for people without lawyers, and for lawyers.",
-   "source": "https://sixthdistrict.nmcourts.gov/nm-supreme-courts-issues-guidelines-for-ai-use/"
+   "status": "In effect since December 4, 2026",
+   "what": "State supreme court AI guidelines. Judges stay responsible for their work, may use only approved tools, and may not require lawyers to disclose or certify AI use.",
+   "source": "https://seconddistrict.nmcourts.gov/wp-content/uploads/sites/21/2026/12/Attachment-1-to-Order-No.-S-1-AO-2026-00030-Guidelines-for-the-Use-of-AI-for-the-Judiciary.pdf"
   },
   {
    "state": "OR",
@@ -171,6 +171,78 @@
    "status": "Rejected by voters",
    "what": "Would have changed who may serve on the Judicial Nominating Commission, which sends the governor names for judgeships.",
    "source": "https://oklahomavoice.com/2026/11/03/voters-give-thumbs-down-to-oklahoma-legislatures-attempt-to-reform-judiciary-selections/"
+  },
+  {
+   "state": "CA",
+   "number": "First District Misc. Order 2026-1",
+   "date": "2026-12-21",
+   "topic": "AI and courts",
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A state appeals court order. Lawyers who use generative AI on a brief, petition or other paper with legal citations must disclose it to the court.",
+   "source": "https://appellate.courts.ca.gov/district-courts/1dca/news/new-order-notifies-counsel-obligation-disclose-use-generative-artificial-intelligence"
+  },
+  {
+   "state": "CA",
+   "number": "Second District Local Rule 10",
+   "date": "2026-12-21",
+   "topic": "AI and courts",
+   "status": "Announced, takes effect February 19, 2027",
+   "what": "A state appeals court rule. Lawyers attach a one-page certificate saying whether they used generative AI and for what, and that they personally verified every citation.",
+   "source": "https://appellate.courts.ca.gov/district-courts/2dca/news/notice-counsel-ai-disclosure-required-starting-january-1-2027"
+  },
+  {
+   "state": "CA",
+   "number": "Fourth District, Division One, Misc. Order 122226",
+   "date": "2026-12-22",
+   "topic": "AI and courts",
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A state appeals court order. Lawyers who use generative AI on a paper with legal citations certify that they used it, checked its output and corrected errors.",
+   "source": "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-122226.pdf"
+  },
+  {
+   "state": "CA",
+   "number": "Fourth District, Division Three, Misc. Order 2026-01",
+   "date": "2026-12-16",
+   "topic": "AI and courts",
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A state appeals court order. Lawyers who use generative AI on a brief, petition or other paper with legal citations must disclose it to the court.",
+   "source": "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-2026-01.pdf"
+  },
+  {
+   "state": "CA",
+   "number": "Sixth District Misc. Order 26-001",
+   "date": "2026-12-23",
+   "topic": "AI and courts",
+   "status": "Adopted, takes effect January 1, 2027",
+   "what": "A state appeals court order. Lawyers who use generative AI on a brief, petition or other paper with legal citations must disclose it to the court.",
+   "source": "https://appellate.courts.ca.gov/district-courts/6dca/news/new-order-notifies-counsel-obligation-disclose-use-generative-artificial-intelligence"
+  },
+  {
+   "state": "US",
+   "number": "D.S.D. Civil Rule 7.2 and Criminal Rule 12.2",
+   "date": "2026-12-01",
+   "topic": "AI and courts",
+   "status": "In effect",
+   "what": "Rules of the federal trial court in South Dakota. Lawyers and people without lawyers must personally review a filing and confirm its accuracy, with or without AI.",
+   "source": "https://www.sdd.uscourts.gov/news/local-rule-changes"
+  },
+  {
+   "state": "US",
+   "number": "E.D. Tex. Rule CR-57 (General Order 26-10)",
+   "date": "2026-11-04",
+   "topic": "AI and courts",
+   "status": "Adopted, subject to a period for public comment",
+   "what": "A federal trial court rule in Texas for criminal cases. Lawyers and defendants without lawyers must review and verify all content that generative AI produces.",
+   "source": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO-26-10_Amending_Local_Rules.pdf"
+  },
+  {
+   "state": "MT",
+   "number": "HB 73",
+   "date": "2026-12-28",
+   "topic": "How judges are chosen",
+   "status": "House Judiciary Committee, hearing listed for January 11, 2027",
+   "what": "Titled “Allow judicial candidate to provide label that appears on ballot.” We read the title and history, and not the full text.",
+   "source": "https://legiscan.com/MT/bill/HB73/2027?guid=1aubL9TSqBrkO48cZpl7AE"
   }
  ]
 }

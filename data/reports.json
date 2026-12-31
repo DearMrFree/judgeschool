@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "reports": [
+  {
+   "date": "2026-12-31",
+   "title": "California’s AI disclosure law for lawyers starts January 1",
+   "summary": "Four California appeals court orders tell lawyers how to disclose AI use under a state law that starts January 1, 2027, and a fifth court has a rule starting in February. We also read New Mexico’s AI guidelines for judges, and added bills on choosing judges in Indiana and Montana. Many of these came before our last report and are new to our list.",
+   "items": [
+    {
+     "kind": "rule",
+     "state": "CA",
+     "head": "California: appeals courts in the First, Fourth and Sixth Districts",
+     "what": "A state law, SB 574, requires lawyers to tell the court when they use generative AI, starting January 1, 2027. Between December 15 and 23, 2026, these courts issued orders on how to do that in papers with legal citations. The Fourth District’s Division One replaced its first order on December 22. We read two of the orders, and court notices about the other two.",
+     "source": "https://complexdiscovery.com/california-appeals-courts-write-the-ai-disclosure-forms-the-statute-left-out/"
+    },
+    {
+     "kind": "rule",
+     "state": "CA",
+     "head": "California: Second District Local Rule 10",
+     "what": "From February 19, 2027, lawyers attach a one-page certificate saying whether they used generative AI and for which tasks, and that they personally verified every citation. People without lawyers do not have to file it. The rule ends when a statewide court rule on the subject takes effect.",
+     "source": "https://appellate.courts.ca.gov/district-courts/2dca/news/notice-counsel-ai-disclosure-required-starting-january-1-2027"
+    },
+    {
+     "kind": "rule",
+     "state": "NM",
+     "head": "New Mexico: what the guidelines say to judges",
+     "what": "We reported these guidelines on December 29 and have now read the part for the judiciary. Judges stay fully responsible for their work and may not use AI as a substitute for judicial discretion. AI tools need approval before use. Courts may not require lawyers to disclose or certify AI use, but may address misuse in a single case.",
+     "source": "https://seconddistrict.nmcourts.gov/wp-content/uploads/sites/21/2026/12/Attachment-1-to-Order-No.-S-1-AO-2026-00030-Guidelines-for-the-Use-of-AI-for-the-Judiciary.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "US",
+     "head": "Federal court in South Dakota: Civil Rule 7.2 and Criminal Rule 12.2",
+     "what": "The court announced on December 1, 2026, that these rules are in effect. Lawyers and people without lawyers must personally review each filing and confirm that it is accurate, even if AI helped create it.",
+     "source": "https://www.sdd.uscourts.gov/news/local-rule-changes"
+    },
+    {
+     "kind": "rule",
+     "state": "US",
+     "head": "Federal court in East Texas: Criminal Rule CR-57",
+     "what": "The chief judge signed the order on November 4, 2026. In criminal cases, lawyers and defendants without lawyers must review and verify all content that generative AI produces. The order makes the change subject to a period for public notice and comment.",
+     "source": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO-26-10_Amending_Local_Rules.pdf"
+    },
+    {
+     "kind": "other",
+     "state": "DC",
+     "head": "District of Columbia: court policy added to our map",
+     "what": "Our map listed the District as not covered by the survey we use. Its courts’ AI policy, dated May 16, 2025, covers judicial officers and staff. It allows approved tools, requires training, and says users may not delegate decisions to any AI tool.",
+     "source": "https://www.dccourts.gov/sites/default/files/Internal-Use-Policy-Final-without-Attachments.pdf"
+    },
+    {
+     "kind": "law",
+     "state": "IN",
+     "head": "Indiana: HB 1059 and SB 26",
+     "what": "Lake County superior court judges would be elected, the way other superior court judges in the state are. The change would come at the general election before each sitting judge’s term expires. LegiScan lists first readings for January 11, 2027, in the House and January 19 in the Senate.",
+     "source": "https://legiscan.com/IN/bill/HB1059/2027?guid=6uWFisBCFPlK8ECmI3Uz0b"
+    },
+    {
+     "kind": "law",
+     "state": "MT",
+     "head": "Montana: HB 73",
+     "what": "Its title is “Allow judicial candidate to provide label that appears on ballot.” It was introduced December 4, 2026, and a House Judiciary Committee hearing is listed for January 11, 2027. We read the title and history, and not the full text.",
+     "source": "https://legiscan.com/MT/bill/HB73/2027?guid=1aubL9TSqBrkO48cZpl7AE"
+    },
+    {
+     "kind": "case",
+     "case": "mobley-v-workday",
+     "state": "CA",
+     "head": "Mobley v. Workday, Inc.",
+     "what": "A docket entry dated December 28, 2026, is a motion asking the court to consider whether another party’s material should be sealed. The hearing on class certification is still set for March 9, 2027.",
+     "source": "https://ailawsuittracker.com/cases/mobley-v-workday-3-23-cv-00770-rfl/"
+    }
+   ],
+   "missed": "The official federal vacancy list, dated December 31, 2026, matches ours, with 16 empty seats. We opened bill pages for Indiana, Montana and Nevada, but could not read Indiana’s or Nevada’s official bill lists and saw only part of Montana’s. For Alabama, Arkansas, Kansas, North Dakota and Oklahoma we made one search each and found nothing to add. We did not recheck the Maryland and Pennsylvania proposals. The other two cases showed no newer docket entry. Some pages were saved copies.",
+   "drafted": "Claude, an AI model made by Anthropic"
+  },
   {
    "date": "2026-12-29",
    "title": "New Mexico adopts AI guidelines, and Oregon’s rule starts January 1",
