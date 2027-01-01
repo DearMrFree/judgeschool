@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "reports": [
+  {
+   "date": "2027-01-01",
+   "title": "Rules on AI in court take effect today in four states and the Tenth Circuit",
+   "summary": "Today is the start date for a California law and for court rules in Texas, Oregon, Iowa and the federal Tenth Circuit. We reported each of these before as coming, and they now apply. We also added three older court rules, from Florida, Oklahoma and Ohio, that were missing from our list.",
+   "items": [
+    {
+     "kind": "law",
+     "state": "CA",
+     "head": "California: SB 574 takes effect",
+     "what": "From today, lawyers must take reasonable steps to verify what AI produces, personally verify every citation they file, and tell the court when they used generative AI. Arbitrators may not hand any part of a decision to AI. We read a law firm’s summary of the law tonight.",
+     "source": "https://www.sullivanattorneys.com/blog/sb-574-sets-generative-ai-rules-for-attorneys-and-arbitrators"
+    },
+    {
+     "kind": "rule",
+     "state": "TX",
+     "head": "Texas: Rule 13 takes effect",
+     "what": "From today, whoever signs a filing represents that they reviewed it and that its citations, quotations and holdings are not fabricated, or that another lawyer verified it. Appellate Rule 9 adds the same kind of certification.",
+     "source": "https://www.txcourts.gov/media/1463808/269092.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "US",
+     "head": "Tenth Circuit: Rule 46.5(B)(4) takes effect",
+     "what": "From today, filers in this federal appeals court certify that a human reviewed the paper and verified that its authorities exist, support the point and are quoted accurately. It applies with or without AI. We read a tracker’s summary tonight, and the court’s own text for our December 28 report.",
+     "source": "https://legalaigovernance.com/tracker/court-orders/ca10-rule-46-5/"
+    },
+    {
+     "kind": "rule",
+     "state": "OR",
+     "head": "Oregon: appellate Rule 1.40(5) takes effect",
+     "what": "From today, whoever signs a filing in Oregon’s appellate courts certifies that it contains no fabricated authority. That includes citations to law that does not exist, misquoted language and invented facts.",
+     "source": "https://www.courts.oregon.gov/rules/ORAP/ORAP-2027-FullPermanentAndTempAmendments.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "IA",
+     "head": "Iowa: Chapter 27 on judges’ use of AI takes effect",
+     "what": "These rules cover judges and the staff who help them decide cases. A new judicial branch committee reviews and approves AI tools before they are used in deciding cases. We read the state bar’s summary tonight.",
+     "source": "https://www.iowabar.org/?pg=IowaBarBlog&blAction=showEntry&blogEntry=148711"
+    },
+    {
+     "kind": "rule",
+     "state": "FL",
+     "head": "Florida: Rule 2.515, new to our list",
+     "what": "In effect since June 15, 2026. Whoever signs a filing, with or without a lawyer, represents that the legal authorities in it exist and are accurately cited. A companion order bars local courts from adding their own AI disclosure or certification rules.",
+     "source": "https://www.15thcircuit.com/sites/default/files/divisions/circuit-civil/ag/SCT-AI.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "OK",
+     "head": "Oklahoma: Court of Criminal Appeals Rule 1.17, new to our list",
+     "what": "In effect since February 18, 2026. Any part of a filing that generative AI produced or changed must be verified as accurate by a person responsible for the document. The court may strike a filing that does not comply, among other penalties.",
+     "source": "https://okcca.net/cases/2026/OK-CR-7/"
+    },
+    {
+     "kind": "rule",
+     "state": "OH",
+     "head": "Ohio: court rule on AI and translation, new to our list",
+     "what": "In effect since November 13, 2025. Courts may not use AI to interpret in legal proceedings or to translate legal documents. They may use it for other text, such as signs, if they say so.",
+     "source": "https://www.courtnewsohio.gov/happening/2025/CourtInterpreterRules_111825.asp"
+    }
+   ],
+   "missed": "The official federal vacancy list, dated December 31, 2026, matches ours, with 16 empty seats. For Colorado, Idaho, Michigan, Minnesota, Nebraska, North Carolina, West Virginia and Wisconsin we made only a search or two each, opened few pages, and found nothing we could confirm and add. We could not recheck New York S 10741 or Pennsylvania’s proposal. The trackers we opened showed no newer entry in the three cases we follow. Maryland’s proposal is still set for a January 5 meeting. Some pages were saved copies.",
+   "drafted": "Claude, an AI model made by Anthropic"
+  },
   {
    "date": "2026-12-31",
    "title": "California’s AI disclosure law for lawyers starts January 1",

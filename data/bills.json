@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "rows": [
   {
    "state": "NY",
@@ -15,7 +15,7 @@
    "number": "SB 574",
    "date": "2026-09-30",
    "topic": "AI and courts",
-   "status": "Signed into law, takes effect January 1, 2027",
+   "status": "Signed into law, in effect since January 1, 2027",
    "what": "Lawyers must verify what AI produces, protect confidential information and tell the court when they used AI. Arbitrators may not hand any part of a decision to AI.",
    "source": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb574"
   },
@@ -24,7 +24,7 @@
    "number": "Chapter 27",
    "date": "2026-07-21",
    "topic": "AI and judges",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A court rule. Judges may not hand decisions to AI, must see that sources are verified, and may use only approved tools with judicial case information.",
    "source": "https://www.iowacourts.gov/static/media/cms/072126_Chapter_27_Rules_A2DADF04FCF49.pdf"
   },
@@ -69,7 +69,7 @@
    "number": "Rule 13 (Misc. Docket No. 26-9092)",
    "date": "2026-12-04",
    "topic": "AI and courts",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A court rule. Whoever signs a filing certifies that it was checked and that its citations, quotations and holdings are not fabricated, with or without AI.",
    "source": "https://www.txcourts.gov/media/1463808/269092.pdf"
   },
@@ -78,7 +78,7 @@
    "number": "Tenth Circuit Rule 46.5(B)(4)",
    "date": "2026-11-20",
    "topic": "AI and courts",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A federal appeals court rule. Filers certify that a human reviewed each paper and verified that its authorities exist, support the point and are quoted accurately.",
    "source": "https://www.ca10.uscourts.gov/sites/ca10/files/clerk/2027Rules_Final_0.pdf"
   },
@@ -123,7 +123,7 @@
    "number": "ORAP 1.40(5)",
    "date": "2026-12-23",
    "topic": "AI and courts",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A state appellate rule. Whoever signs a filing certifies that it contains no fabricated authority, whether created by AI or otherwise.",
    "source": "https://www.courts.oregon.gov/rules/ORAP/ORAP-2027-FullPermanentAndTempAmendments.pdf"
   },
@@ -177,7 +177,7 @@
    "number": "First District Misc. Order 2026-1",
    "date": "2026-12-21",
    "topic": "AI and courts",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A state appeals court order. Lawyers who use generative AI on a brief, petition or other paper with legal citations must disclose it to the court.",
    "source": "https://appellate.courts.ca.gov/district-courts/1dca/news/new-order-notifies-counsel-obligation-disclose-use-generative-artificial-intelligence"
   },
@@ -243,6 +243,33 @@
    "status": "House Judiciary Committee, hearing listed for January 11, 2027",
    "what": "Titled “Allow judicial candidate to provide label that appears on ballot.” We read the title and history, and not the full text.",
    "source": "https://legiscan.com/MT/bill/HB73/2027?guid=1aubL9TSqBrkO48cZpl7AE"
+  },
+  {
+   "state": "FL",
+   "number": "Rule 2.515(d)(2)(D) (No. SC2026-0673)",
+   "date": "2026-05-28",
+   "topic": "AI and courts",
+   "status": "In effect since June 15, 2026",
+   "what": "A court rule. Whoever signs a filing, with or without a lawyer, represents that the legal authorities in it exist and are accurately cited. A companion order bars local courts from adding their own AI disclosure rules.",
+   "source": "https://www.15thcircuit.com/sites/default/files/divisions/circuit-civil/ag/SCT-AI.pdf"
+  },
+  {
+   "state": "OK",
+   "number": "Court of Criminal Appeals Rule 1.17",
+   "date": "2026-02-18",
+   "topic": "AI and courts",
+   "status": "In effect since February 18, 2026",
+   "what": "A court rule for the state’s highest criminal court. Any part of a filing that generative AI produced or changed must be verified as accurate by a person responsible for the document.",
+   "source": "https://okcca.net/cases/2026/OK-CR-7/"
+  },
+  {
+   "state": "OH",
+   "number": "Sup.R. 9.09 (first adopted as Sup.R. 87)",
+   "date": "2025-11-13",
+   "topic": "AI and courts",
+   "status": "In effect",
+   "what": "A court rule. Courts may not use AI to interpret in legal proceedings or to translate legal documents. They may use it for other text, such as signs, if they say so.",
+   "source": "https://www.courtnewsohio.gov/happening/2025/CourtInterpreterRules_111825.asp"
   }
  ]
 }
