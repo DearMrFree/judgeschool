@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "reports": [
+  {
+   "date": "2027-01-02",
+   "title": "Mississippi’s new supreme court districts, and Washington’s AI proposal for lawyers",
+   "summary": "We added a Mississippi law that redraws the districts used to elect supreme court justices, and a Washington proposal on lawyers’ use of AI that is open for comment until April 30. We also added Indiana and New York court rules from 2026 that were missing from our list. Three California appeals court orders now apply. Apart from the California start date, these events came before our last report.",
+   "items": [
+    {
+     "kind": "law",
+     "state": "MS",
+     "head": "Mississippi: HB 1 redraws supreme court districts",
+     "what": "The governor signed it on December 10, 2026, after votes of 69 to 38 in the House and 32 to 17 in the Senate. News reports say the bill states that race was not used, and that one aim was to improve Republicans’ chances in nonpartisan court races. Democrats said the map could dilute Black voters’ votes.",
+     "source": "https://legiscan.com/MS/bill/HB1/2026/X2?guid=3XavKRKdYyqAjyHjTTbqED"
+    },
+    {
+     "kind": "rule",
+     "state": "WA",
+     "head": "Washington: proposed AI comments to lawyers’ ethics rules",
+     "what": "The state supreme court approved these for public comment in an amended order dated December 9, 2026. They would add comments on AI to eleven rules, including the one on candor to a court. Comments are due April 30, 2027. We read two summaries, and could not open the order.",
+     "source": "https://www.clearpractice.ai/resources/ai-regulation-library/wa-rpc-ai-comments"
+    },
+    {
+     "kind": "rule",
+     "state": "IN",
+     "head": "Indiana: Trial Rules 11 and 11.1, new to our list",
+     "what": "In effect since August 1, 2026. A lawyer who signs a filing certifies that any legal authority it cites is authentic, and a new rule asks the same of people without lawyers. A court may strike a filing by a person without a lawyer that does not comply.",
+     "source": "https://www.in.gov/courts/files/order-rules-2026-26S-MS-8.pdf"
+    },
+    {
+     "kind": "rule",
+     "state": "NY",
+     "head": "New York: Part 161 on AI in court papers, new to our list",
+     "what": "In effect since June 1, 2026, in the state’s Unified Court System. It says AI use in preparing court papers should not be prohibited if filers meet their existing duties, and that they should not be required to disclose it. We read a tracker’s summary, and could not open the court’s page.",
+     "source": "https://legalaigovernance.com/tracker/court-orders/ny-part-161-ai-policy/"
+    },
+    {
+     "kind": "rule",
+     "state": "CA",
+     "head": "California: three appeals court orders now apply",
+     "what": "Since January 1, 2027, lawyers must tell the court when they use generative AI on papers with legal citations in the Sixth District and in Divisions One and Three of the Fourth District. We reported these orders on December 31 as coming.",
+     "source": "https://appellate.courts.ca.gov/district-courts/6dca/news/new-order-notifies-counsel-obligation-disclose-use-generative-artificial-intelligence"
+    }
+   ],
+   "missed": "The copy of the federal vacancy list we could open was saved on January 1. It is dated December 31, 2026, and matches ours, with 16 empty seats. We could not open the docket page for Barrows v. Humana. The trackers for the other two cases showed no newer entry. We could not recheck South Carolina H 3028 or Pennsylvania’s proposal. For Connecticut, Delaware, Hawaii, Illinois, New Jersey, South Dakota and Vermont we made only a search or so each, opened few pages, and found no new bill or rule to add. Many pages were saved copies.",
+   "drafted": "Claude, an AI model made by Anthropic"
+  },
   {
    "date": "2027-01-01",
    "title": "Rules on AI in court take effect today in four states and the Tenth Circuit",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "rows": [
   {
    "state": "NY",
@@ -33,9 +33,9 @@
    "number": "Practice Book 4-9",
    "date": "2026-06-23",
    "topic": "AI and courts",
-   "status": "In effect",
-   "what": "A court rule. Anyone who uses generative AI on a filing must check every citation it produced.",
-   "source": "https://legalaigovernance.com/blog/statewide-ai-court-rules-2026/"
+   "status": "In effect since June 23, 2026",
+   "what": "A court rule. Anyone who uses generative AI to create or edit a filing must independently verify all citations, legal authorities and evidence it produced.",
+   "source": "https://www.jud.ct.gov/legalresources/NewsLog/Post?id=6805"
   },
   {
    "state": "SC",
@@ -195,7 +195,7 @@
    "number": "Fourth District, Division One, Misc. Order 122226",
    "date": "2026-12-22",
    "topic": "AI and courts",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A state appeals court order. Lawyers who use generative AI on a paper with legal citations certify that they used it, checked its output and corrected errors.",
    "source": "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-122226.pdf"
   },
@@ -204,7 +204,7 @@
    "number": "Fourth District, Division Three, Misc. Order 2026-01",
    "date": "2026-12-16",
    "topic": "AI and courts",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A state appeals court order. Lawyers who use generative AI on a brief, petition or other paper with legal citations must disclose it to the court.",
    "source": "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-2026-01.pdf"
   },
@@ -213,7 +213,7 @@
    "number": "Sixth District Misc. Order 26-001",
    "date": "2026-12-23",
    "topic": "AI and courts",
-   "status": "Adopted, takes effect January 1, 2027",
+   "status": "In effect since January 1, 2027",
    "what": "A state appeals court order. Lawyers who use generative AI on a brief, petition or other paper with legal citations must disclose it to the court.",
    "source": "https://appellate.courts.ca.gov/district-courts/6dca/news/new-order-notifies-counsel-obligation-disclose-use-generative-artificial-intelligence"
   },
@@ -270,6 +270,42 @@
    "status": "In effect",
    "what": "A court rule. Courts may not use AI to interpret in legal proceedings or to translate legal documents. They may use it for other text, such as signs, if they say so.",
    "source": "https://www.courtnewsohio.gov/happening/2025/CourtInterpreterRules_111825.asp"
+  },
+  {
+   "state": "MS",
+   "number": "HB 1 (second special session of 2026)",
+   "date": "2026-12-10",
+   "topic": "How judges are chosen",
+   "status": "Signed into law December 10, 2026",
+   "what": "Redraws the three districts used to elect state supreme court justices. It is the first new map since 1987.",
+   "source": "https://legiscan.com/MS/bill/HB1/2026/X2?guid=3XavKRKdYyqAjyHjTTbqED"
+  },
+  {
+   "state": "WA",
+   "number": "Order 25700-A-1716",
+   "date": "2026-12-09",
+   "topic": "AI and courts",
+   "status": "Proposed, comments due April 30, 2027",
+   "what": "Would add comments on AI to eleven ethics rules for lawyers, including the rule on candor to a court.",
+   "source": "https://www.clearpractice.ai/resources/ai-regulation-library/wa-rpc-ai-comments"
+  },
+  {
+   "state": "IN",
+   "number": "Trial Rules 11 and 11.1 (No. 26S-MS-8)",
+   "date": "2026-07-14",
+   "topic": "AI and courts",
+   "status": "In effect since August 1, 2026",
+   "what": "A court rule. Whoever signs a filing, with or without a lawyer, certifies that any legal authority it cites is authentic. It covers filings prepared with AI.",
+   "source": "https://www.in.gov/courts/files/order-rules-2026-26S-MS-8.pdf"
+  },
+  {
+   "state": "NY",
+   "number": "22 NYCRR Part 161 (AO/75/26)",
+   "date": "2026-03-25",
+   "topic": "AI and courts",
+   "status": "In effect since June 1, 2026",
+   "what": "A statewide court policy. AI use in preparing court papers should not be prohibited if filers meet their existing duties, and filers should not be required to disclose it.",
+   "source": "https://legalaigovernance.com/tracker/court-orders/ny-part-161-ai-policy/"
   }
  ]
 }
